@@ -1,14 +1,14 @@
 # Handoff — 2026-12-19 — Liberdade de criar, kit publicado e distribuição de dois episódios
 
 ## Projeto e escopo
-Raiz ~/projetos/liberdade-de-criar. Nei aprovou os dois vídeos RefazVideo em português, a publicação nos canais lives1, lives3 e lives11, no portal e no Telegram INEMA.IA e a inclusão dos dois PDFs originais no repositório público. O pedido mais recente foi salvar esta passagem de contexto dentro do projeto.
+Raiz ~/projetos/liberdade-de-criar. Nei aprovou os dois vídeos RefazVideo em português, a publicação nos canais lives1, lives3 e lives11, no portal e no Telegram ARCKHÉ AI.IA e a inclusão dos dois PDFs originais no repositório público. O pedido mais recente foi salvar esta passagem de contexto dentro do projeto.
 
 ## Objetivo atual
-Concluir a distribuição sem duplicar entradas. O fechamento exige seis links próprios, dois episódios no guia e no portal, postagem no INEMA.IA e kit acessível com PDFs e laboratório. Estado conferido em 19/12 às 17h07 de Brasília.
+Concluir a distribuição sem duplicar entradas. O fechamento exige seis links próprios, dois episódios no guia e no portal, postagem no ARCKHÉ AI.IA e kit acessível com PDFs e laboratório. Estado conferido em 19/12 às 17h07 de Brasília.
 
 ## Estado aceito
-- [confirmed] Kit https://github.com/inematds/liberdade-de-criar com leituras, águia, dados fictícios e comparação entre limite de volume e calendário — commit 40abd66.
-- [confirmed] Guia https://inematds.github.io/liberdade-de-criar/guia/ e versões en/ e es/, READMEs e playbooks publicados. Vídeo 1 incorporado — commits d238ae3, 038e8e6 e 897c32f. Recibo em ~/projetos/output/explica-RCOzNaFtbYQ/projeto/RESULTADO.json.
+- [confirmed] Kit https://github.com/linnoff88-dev/arckhe-liberdade-de-criar com leituras, águia, dados fictícios e comparação entre limite de volume e calendário — commit 40abd66.
+- [confirmed] Guia https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/ e versões en/ e es/, READMEs e playbooks publicados. Vídeo 1 incorporado — commits d238ae3, 038e8e6 e 897c32f. Recibo em ~/projetos/output/explica-RCOzNaFtbYQ/projeto/RESULTADO.json.
 - [confirmed] Portal recebeu o vídeo 1 em bb255c4 e o card do kit em 7ae0054. Busca fa1c7b4 e PRO 57eea02 conforme o mesmo recibo.
 - [confirmed] Montagem e revisão concluídas pelos vigias 5035 e 5036. Episódio 1 com 3min25s e episódio 2 com 4min20s. Arquivos em ~/projetos/output/explica-RCOzNaFtbYQ/ep1/ e ep2/, sob v2/final/*-pronto.mp4. Evidência em fase2/CONTINUAR.resultado de cada pasta.
 - [confirmed] lives11 publicou https://www.youtube.com/watch?v=eRKnCsWFVrc e https://www.youtube.com/watch?v=_gE0Xv9NQQU — recibos embed/ep1-lives11.txt e embed/ep2-lives11.txt na pasta de produção e fila x3 5067 e 5070.
@@ -18,14 +18,14 @@ Concluir a distribuição sem duplicar entradas. O fechamento exige seis links p
 - [unverified] Nenhum recibo de postagem da série no Telegram até a consulta.
 
 ## Decisões
-- Mostrar e citar Gates no Decoder. Separar as estimativas dele da interpretação de Nei. Os níveis AL são da INEMA. AL6 é hipótese. Usar o teste de vendas e o fecho com a águia. O exemplo antigo de orçamento foi descartado.
+- Mostrar e citar Gates no Decoder. Separar as estimativas dele da interpretação de Nei. Os níveis AL são da ARCKHÉ AI. AL6 é hipótese. Usar o teste de vendas e o fecho com a águia. O exemplo antigo de orçamento foi descartado.
 - Cada vídeo entra no portal ao obter sua primeira URL. Manter uma entrada por episódio. O primeiro já entrou pelo lives11. O post da série reúne os dois links e o kit.
 
 ## Não fazer (restrições e travas)
 - Não reenviar ao HeyGen, trocar o plano ou alterar falas aprovadas. Não gerar novos episódios nem reenfileirar itens existentes — fonte ~/projetos/output/explica-RCOzNaFtbYQ/fase.md.
 - Não publicar diretamente no YouTube fora da fila x3, não duplicar o post e não excluir nada no Telegram — fontes ~/projetos/output/explica-RCOzNaFtbYQ/embed/CONTINUAR.md e ~/.claude/CLAUDE.md.
 - Não alterar PDFs originais nem publicar arquivos brutos de produção — fonte ~/projetos/output/explica-RCOzNaFtbYQ/projeto/instrucoes.md e SHA256SUMS.
-- Não usar APIs de modelos, modelos locais novos ou geração paga sem autorização. Não consultar Vercel. Respeitar autor inematds no kit e NeiMaldaner no portal — fontes ~/.claude/CLAUDE.md e ~/projetos/portal/CLAUDE.md.
+- Não usar APIs de modelos, modelos locais novos ou geração paga sem autorização. Não consultar Vercel. Respeitar autor linnoff88-dev no kit e NeiMaldaner no portal — fontes ~/.claude/CLAUDE.md e ~/projetos/portal/CLAUDE.md.
 - Este handoff não concede autorização adicional nem solicita push do próprio registro. Evitar publicar handoffs locais junto a alterações futuras sem revisão.
 
 ## Arquivos alterados

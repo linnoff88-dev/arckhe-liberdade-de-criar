@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Freedom to Create](guia/assets/banner-en.jpg)](https://inematds.github.io/liberdade-de-criar/guia/en/)
+[![Freedom to Create](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/en/)
 
 ![The tool changes. The freedom to create remains.](aguia.png)
 
@@ -14,17 +14,17 @@ You want to use AI while keeping the ability to decide how the work gets done, c
 
 ## 📖 User guide
 
-Full guide (landing page + step-by-step instructions): **https://inematds.github.io/liberdade-de-criar/guia/en/**
+Full guide (landing page + step-by-step instructions): **https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/en/**
 
 ## Reading and video
 
 - [Bill Gates and the Future of Work · PDF, 3 pages](pdf/Bill_Gates_IA_e_Trabalho.pdf) (in Portuguese) — estimated timelines, income, control, and purpose.
-- [INEMA — Freedom to Create · PDF, 6 pages](pdf/INEMA_Liberdade_de_Criar.pdf) (in Portuguese) — from talking with AI to building independent systems.
+- [ARCKHÉ AI — Freedom to Create · PDF, 6 pages](pdf/INEMA_Liberdade_de_Criar.pdf) (in Portuguese) — from talking with AI to building independent systems.
 - [Episode 1 · Bill Gates and AI · 3 min 25 s · audio in Portuguese](https://www.youtube.com/watch?v=eRKnCsWFVrc)
 - [Episode 2 · How to keep your independence with AI · 4 min 20 s · audio in Portuguese](https://www.youtube.com/watch?v=_gE0Xv9NQQU)
 - [Implementation playbook](PLAYBOOK.en.md)
 
-The timelines are Bill Gates's estimates from his interview with Nilay Patel on Decoder (The Verge). The autonomy levels reflect INEMA's interpretation. AL6 is a hypothesis. The demo compares rules chosen by a person.
+The timelines are Bill Gates's estimates from his interview with Nilay Patel on Decoder (The Verge). The autonomy levels reflect ARCKHÉ AI's interpretation. AL6 is a hypothesis. The demo compares rules chosen by a person.
 
 ## Installation and use
 

@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
+<link rel="icon" href="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Libertad de crear — revisa la regla antes de delegar en la IA</title>
 <meta name="description" content="La IA hará cada vez más de tu trabajo. En un laboratorio gratis, descubre por qué dos alertas iguales esconden decisiones diferentes. Encontrarás lecturas sobre Bill Gates y la visión de Nei Maldaner.">
 <meta property="og:title" content="Libertad de crear: la herramienta cambia, la libertad queda">
-<meta property="og:description" content="Dos alertas iguales, dos decisiones diferentes. Gratis en inema.club.">
-<meta property="og:image" content="https://inematds.github.io/liberdade-de-criar/guia/assets/banner-es.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/liberdade-de-criar/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/liberdade-de-criar/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/liberdade-de-criar/guia/es/">
+<meta property="og:description" content="Dos alertas iguales, dos decisiones diferentes. Gratis en arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -304,9 +305,7 @@
   <span class="marca">
     <a class="logo" href="#top">🦅 Libertad de crear</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Secciones"><a href="#jeitos">5 libertades</a><a href="#importantes">Preguntas</a><a href="#comecar">En la práctica</a><a href="#prova">Medido</a></nav>
   <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" aria-current="true" href="./">ES</a></span>
@@ -324,7 +323,7 @@
 <div class="h-bot">
 <div class="cta">
 <a class="btn" href="#comecar">Copiar la instrucción y empezar</a>
-<a class="btn ghost" href="https://inematds.github.io/liberdade-de-criar/laboratorio/" target="_blank" rel="noopener">Abrir el laboratorio</a>
+<a class="btn ghost" href="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/laboratorio/" target="_blank" rel="noopener">Abrir el laboratorio</a>
 </div>
 <ul class="fatos">
 <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Gratis. El laboratorio se abre en el navegador, sin cuenta y sin instalar nada.</span></li>
@@ -347,7 +346,7 @@
 </ul>
 <p class="mut">Puedes leer y experimentar. Una vez descargado, el laboratorio funciona en el navegador incluso sin internet.</p>
 <h2 style="margin-top:44px">Qué es un nivel de autonomía</h2>
-<p class="sub">En INEMA, usamos AL (del inglés autonomy level, nivel de autonomía) para indicar cuánto puede hacer la IA por su cuenta. En el AL2 das instrucciones y haces preguntas. En el AL3 creas una rutina con la IA. En el AL4 la IA prepara el trabajo y tú lo revisas. En el AL5 la IA actúa según tus reglas. El AL6, en el que el sistema mejora sus propias reglas, es una hipótesis que todavía hay que poner a prueba. La escala es de INEMA, no de Bill Gates.</p>
+<p class="sub">En ARCKHÉ AI, usamos AL (del inglés autonomy level, nivel de autonomía) para indicar cuánto puede hacer la IA por su cuenta. En el AL2 das instrucciones y haces preguntas. En el AL3 creas una rutina con la IA. En el AL4 la IA prepara el trabajo y tú lo revisas. En el AL5 la IA actúa según tus reglas. El AL6, en el que el sistema mejora sus propias reglas, es una hipótesis que todavía hay que poner a prueba. La escala es de ARCKHÉ AI, no de Bill Gates.</p>
 
 <p class="analogia"><b>Como en el día a día:</b> aprender a manejar. Primero observas cómo maneja otra persona. Luego manejas con el instructor a tu lado y, al final, por tu cuenta. En cada etapa sabes dónde está el freno.</p>
 </div></div></section>
@@ -381,7 +380,7 @@
 <article class="passo">
 <header><span class="n">1</span><h3>Lees los dos PDF</h3></header>
 <div class="quem"><span class="tag">Tú</span><p>El PDF sobre Bill Gates presenta los plazos que estima y tres desafíos: control, distribución y propósito. El PDF de Nei Maldaner cuenta por qué volvió a usar la computadora y qué significa la libertad de crear.</p></div>
-<p class="porque"><span>Por qué</span> Distinguir las estimaciones de Gates de la interpretación de INEMA ayuda a evitar que confundas una opinión con un hecho.</p>
+<p class="porque"><span>Por qué</span> Distinguir las estimaciones de Gates de la interpretación de ARCKHÉ AI ayuda a evitar que confundas una opinión con un hecho.</p>
 </article>
 <article class="passo">
 <header><span class="n">2</span><h3>Comparas dos reglas en el laboratorio</h3></header>
@@ -508,8 +507,8 @@
 <p class="kicker">Preguntas importantes</p>
 <h2>Dos preguntas antes de empezar</h2>
 <div class="questao">
-<h3 class="q-tit">1¿Qué dijo Bill Gates y cómo lo interpreta INEMA?</h3>
-<p class="sub">Gates dio esos plazos como estimaciones en su entrevista con Decoder. La escala de autonomía y las conclusiones sobre la libertad son de INEMA.</p>
+<h3 class="q-tit">1¿Qué dijo Bill Gates y cómo lo interpreta ARCKHÉ AI?</h3>
+<p class="sub">Gates dio esos plazos como estimaciones en su entrevista con Decoder. La escala de autonomía y las conclusiones sobre la libertad son de ARCKHÉ AI.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Estimaciones de Bill Gates</h3>
@@ -520,9 +519,9 @@
 </ul>
 </div>
 <div class="bloco">
-<h3>Interpretación de INEMA</h3>
+<h3>Interpretación de ARCKHÉ AI</h3>
 <ul class="lista">
-<li><div><strong>Los niveles AL2 a AL6</strong><span>forman parte de una escala de INEMA. Gates no usó esos niveles.</span></div></li>
+<li><div><strong>Los niveles AL2 a AL6</strong><span>forman parte de una escala de ARCKHÉ AI. Gates no usó esos niveles.</span></div></li>
 <li><div><strong>El AL6</strong><span>es una hipótesis: un sistema podría aprender una regla equivocada y repetir el error a gran escala.</span></div></li>
 <li><div><strong>Las cinco libertades</strong><span>reflejan la visión de Nei Maldaner, no una predicción.</span></div></li>
 </ul>
@@ -558,7 +557,7 @@
 <section id="precisa"><div class="wrap">
 <p class="kicker">Antes de empezar</p>
 <h2>Qué necesitas y qué no promete el kit</h2>
-<p class="sub"><strong>¿Solo quieres probarlo?</strong> Abre el <a href="https://inematds.github.io/liberdade-de-criar/laboratorio/" target="_blank" rel="noopener">laboratorio</a> en el navegador, incluso desde tu celular.</p>
+<p class="sub"><strong>¿Solo quieres probarlo?</strong> Abre el <a href="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/laboratorio/" target="_blank" rel="noopener">laboratorio</a> en el navegador, incluso desde tu celular.</p>
 <div class="duas">
 <div class="bloco">
 <h3>Qué necesitas</h3>
@@ -593,13 +592,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copiar la instrucción</span></button>
 </div>
-<pre id="pedidoTxt">Lee el repositorio https://github.com/inematds/liberdade-de-criar (el README, el PLAYBOOK.md y la carpeta laboratorio). Explícame con palabras simples por qué las reglas «Volume mínimo» (Volumen mínimo) y «Calendário» (Calendario) generan la misma cantidad de avisos, pero llevan a decisiones distintas. Espera mi confirmación antes de instalar o cambiar algo. Cuando te dé el visto bueno, descarga el kit en una de mis carpetas, ejecuta la prueba de las tres reglas y muéstrame las falsas alarmas y las pérdidas de cada una. Luego propón un quinto caso en el que una tienda esté abierta y se haya quedado sin inventario. Escribe una prueba que falle si se toma como cero una venta que no se registró. No envíes ningún aviso real. Al final, pregúntame qué regla elijo y quién puede detener el envío.</pre>
+<pre id="pedidoTxt">Lee el repositorio https://github.com/linnoff88-dev/arckhe-liberdade-de-criar (el README, el PLAYBOOK.md y la carpeta laboratorio). Explícame con palabras simples por qué las reglas «Volume mínimo» (Volumen mínimo) y «Calendário» (Calendario) generan la misma cantidad de avisos, pero llevan a decisiones distintas. Espera mi confirmación antes de instalar o cambiar algo. Cuando te dé el visto bueno, descarga el kit en una de mis carpetas, ejecuta la prueba de las tres reglas y muéstrame las falsas alarmas y las pérdidas de cada una. Luego propón un quinto caso en el que una tienda esté abierta y se haya quedado sin inventario. Escribe una prueba que falle si se toma como cero una venta que no se registró. No envíes ningún aviso real. Al final, pregúntame qué regla elijo y quién puede detener el envío.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
-<div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut">Abre el <a href="https://inematds.github.io/liberdade-de-criar/laboratorio/" target="_blank" rel="noopener">laboratorio</a> y lee los PDF originales (en portugués): <a href="https://github.com/inematds/liberdade-de-criar/blob/main/pdf/Bill_Gates_IA_e_Trabalho.pdf" target="_blank" rel="noopener">Bill Gates y el futuro del trabajo</a> y <a href="https://github.com/inematds/liberdade-de-criar/blob/main/pdf/INEMA_Liberdade_de_Criar.pdf" target="_blank" rel="noopener">INEMA, Libertad de crear</a>.</p></div>
-<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">El kit viene en una carpeta con el laboratorio, los datos y las lecturas. No requiere instalador. Encuéntralo en el repositorio <a href="https://github.com/inematds/liberdade-de-criar" target="_blank" rel="noopener">github.com/inematds/liberdade-de-criar</a>.</p></div>
-<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/inematds/liberdade-de-criar/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armar el kit desde cero, consulta la <a href="https://github.com/inematds/liberdade-de-criar/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
+<div class="bloco"><h3>¿Solo quieres entenderlo sin instalar nada?</h3><p class="mut">Abre el <a href="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/laboratorio/" target="_blank" rel="noopener">laboratorio</a> y lee los PDF originales (en portugués): <a href="https://github.com/linnoff88-dev/arckhe-liberdade-de-criar/blob/main/pdf/Bill_Gates_IA_e_Trabalho.pdf" target="_blank" rel="noopener">Bill Gates y el futuro del trabajo</a> y <a href="https://github.com/linnoff88-dev/arckhe-liberdade-de-criar/blob/main/pdf/INEMA_Liberdade_de_Criar.pdf" target="_blank" rel="noopener">ARCKHÉ AI, Libertad de crear</a>.</p></div>
+<div class="bloco"><h3>¿Dónde se descarga?</h3><p class="mut">El kit viene en una carpeta con el laboratorio, los datos y las lecturas. No requiere instalador. Encuéntralo en el repositorio <a href="https://github.com/linnoff88-dev/arckhe-liberdade-de-criar" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-liberdade-de-criar</a>.</p></div>
+<div class="bloco"><h3>¿Tienes perfil técnico?</h3><p class="mut">Los comandos y los archivos están en el <a href="https://github.com/linnoff88-dev/arckhe-liberdade-de-criar/blob/main/README.es.md" target="_blank" rel="noopener">README</a>. Para armar el kit desde cero, consulta la <a href="https://github.com/linnoff88-dev/arckhe-liberdade-de-criar/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">guía de implementación</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -608,7 +607,7 @@
 <h2>Mira el proyecto en video</h2>
 
 <!-- VIDEOS:INICIO (gerado por guia-videos; não editar à mão) -->
-<style>.gv{--gv-a:var(--amb,var(--fill,#FACC15));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Entiende el proyecto<span class="gv-n">2</span><span class="gv-o">(en portugués)</span></h3><div class="gv-ex"><div class="gv-c"><button type="button" class="gv-v" data-id="eRKnCsWFVrc" aria-label="Ver: Bill Gates e a IA. Seu trabalho muda antes de a vida ficar mais barata?"><img src="https://i.ytimg.com/vi/eRKnCsWFVrc/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">Bill Gates e a IA. Seu trabalho muda antes de a vida ficar mais barata?</p></div><div class="gv-c"><button type="button" class="gv-v" data-id="_gE0Xv9NQQU" aria-label="Ver: Bill Gates e o futuro do trabalho. Como manter sua independência com a IA?"><img src="https://i.ytimg.com/vi/_gE0Xv9NQQU/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">Bill Gates e o futuro do trabalho. Como manter sua independência com a IA?</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
+<style>.gv{--gv-a:var(--amb,var(--fill,#6C67BD));--gv-l:var(--line,#272730);--gv-c:var(--card,#16161e);--gv-m:var(--mut,#9a9aa6);margin-top:22px}.gv-grp+.gv-grp{margin-top:44px;padding-top:30px;border-top:1px solid var(--gv-l)}.gv h3{font-family:inherit;font-size:1.15rem;font-weight:700;margin:0 0 16px;display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}.gv h3:before{content:"";width:4px;height:1em;border-radius:2px;background:var(--gv-a);align-self:center}.gv-n{font-size:.8rem;font-weight:500;color:var(--gv-m)}.gv-ex{display:grid;gap:18px;grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:start;max-width:1100px}.gv-ex.gv-1{grid-template-columns:minmax(0,860px)}.gv-o{font-size:.75rem;color:var(--gv-m);font-weight:400;margin-left:6px}.gv-g{display:grid;gap:18px 14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}.gv-g.gv-s{grid-template-columns:repeat(auto-fill,minmax(150px,190px))}.gv-c{margin:0;min-width:0}.gv-v{position:relative;display:block;width:100%;aspect-ratio:16/9;border:1px solid var(--gv-l);border-radius:14px;overflow:hidden;background:#000;cursor:pointer;padding:0}.gv-s .gv-v{aspect-ratio:9/16}.gv-ex>.gv-c:first-child .gv-v{border-radius:16px}.gv-v img{width:100%;height:100%;object-fit:cover;display:block}.gv-v iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.gv-p{position:absolute;left:10px;bottom:10px;width:42px;height:42px;border-radius:50%;background:var(--gv-a);box-shadow:0 3px 14px rgba(0,0,0,.55);transition:transform .15s}.gv-v:hover .gv-p{transform:scale(1.1)}.gv-ex>.gv-c:first-child .gv-p{width:56px;height:56px;left:14px;bottom:14px}.gv-p:after{content:"";position:absolute;left:16px;top:12px;border-left:14px solid #0c0c10;border-top:9px solid transparent;border-bottom:9px solid transparent}.gv-ex>.gv-c:first-child .gv-p:after{left:22px;top:17px;border-left-width:17px;border-top-width:11px;border-bottom-width:11px}.gv-t{margin:8px 2px 0;font-size:.88rem;line-height:1.35;color:var(--txt,#e9e9ee)}.gv-ex>.gv-c:first-child .gv-t{font-size:1rem}.gv-r{display:flex;gap:12px;align-items:center;border:1px solid var(--gv-l);border-radius:12px;background:var(--gv-c);padding:8px;text-decoration:none;color:inherit}.gv-r img{width:120px;aspect-ratio:16/9;object-fit:cover;border-radius:8px}.gv-r span{font-size:.9rem;line-height:1.35}@media(max-width:700px){.gv-ex{grid-template-columns:1fr}.gv-grp+.gv-grp{margin-top:34px;padding-top:24px}}@media(max-width:600px){.gv-g.gv-s{grid-template-columns:1fr 1fr}.gv-t{font-size:.82rem}.gv-r img{width:96px}}</style><div class="gv"><div class="gv-grp"><h3>Entiende el proyecto<span class="gv-n">2</span><span class="gv-o">(en portugués)</span></h3><div class="gv-ex"><div class="gv-c"><button type="button" class="gv-v" data-id="eRKnCsWFVrc" aria-label="Ver: Bill Gates e a IA. Seu trabalho muda antes de a vida ficar mais barata?"><img src="https://i.ytimg.com/vi/eRKnCsWFVrc/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">Bill Gates e a IA. Seu trabalho muda antes de a vida ficar mais barata?</p></div><div class="gv-c"><button type="button" class="gv-v" data-id="_gE0Xv9NQQU" aria-label="Ver: Bill Gates e o futuro do trabalho. Como manter sua independência com a IA?"><img src="https://i.ytimg.com/vi/_gE0Xv9NQQU/hqdefault.jpg" alt="" loading="lazy"><span class="gv-p"></span></button><p class="gv-t">Bill Gates e o futuro do trabalho. Como manter sua independência com a IA?</p></div></div></div></div><script>document.addEventListener("click",function(e){var b=e.target.closest&&e.target.closest(".gv-v");if(!b||b.dataset.on)return;b.dataset.on=1;var f=document.createElement("iframe");f.src="https://www.youtube-nocookie.com/embed/"+b.dataset.id+"?autoplay=1&rel=0";f.allow="autoplay; encrypted-media; picture-in-picture; fullscreen";f.allowFullscreen=true;f.title=b.getAttribute("aria-label")||"";b.appendChild(f);});</script>
 <!-- VIDEOS:FIM -->
 </div></section>
 
@@ -634,25 +633,25 @@
 <details><summary>¿Cuesta algo?</summary><p>El kit es gratis y abierto. Si usas la IA para ejecutar la prueba, lo hará con tu suscripción a Claude o Codex.</p></details>
 <details><summary>¿Los datos de las tiendas son reales?</summary><p>No. Son cuatro casos ficticios que muestran cómo una regla puede ocultar una caída real.</p></details>
 <details><summary>¿Dónde dijo eso Bill Gates?</summary><p>En la entrevista que le hizo Nilay Patel en Decoder, el podcast de The Verge. El PDF resume los plazos y los desafíos que mencionó. El primer video de la serie muestra los fragmentos de la entrevista.</p></details>
-<details><summary>¿Qué son Zelador, Observador y EngineBridge?</summary><p>Son proyectos de INEMA para investigar fallas, supervisión y dependencia de proveedores. El PDF propone una prueba con Zelador. Aún no hay resultados.</p></details>
+<details><summary>¿Qué son Zelador, Observador y EngineBridge?</summary><p>Son proyectos de ARCKHÉ AI para investigar fallas, supervisión y dependencia de proveedores. El PDF propone una prueba con Zelador. Aún no hay resultados.</p></details>
 <details><summary>¿El kit envía avisos de verdad?</summary><p>No. Se ejecuta cuando se lo pides y no programa envíos. Antes de automatizar, acuerda quién puede detener el proceso y guarda la regla anterior.</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>¿Qué vas a querer seguir descubriendo aunque mañana puedas pedir que te den todo hecho?</h2>
-<p>El kit Liberdade de criar está gratis en inema.club, directo en internet.</p>
+<p>El kit Liberdade de criar está gratis en arckhe, directo en internet.</p>
 <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a></div>
-<p class="tresv"><a href="https://inematds.github.io/liberdade-de-criar/laboratorio/" target="_blank" rel="noopener">El laboratorio</a><a href="https://github.com/inematds/liberdade-de-criar/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/inematds/liberdade-de-criar" target="_blank" rel="noopener">El kit en GitHub</a></p>
+<p class="tresv"><a href="https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/laboratorio/" target="_blank" rel="noopener">El laboratorio</a><a href="https://github.com/linnoff88-dev/arckhe-liberdade-de-criar/blob/main/PLAYBOOK.es.md" target="_blank" rel="noopener">Construir desde cero (guía paso a paso)</a><a href="https://github.com/linnoff88-dev/arckhe-liberdade-de-criar" target="_blank" rel="noopener">El kit en GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Pie de página">
-    <span>Libertad de crear · kit de INEMA</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/liberdade-de-criar" target="_blank" rel="noopener">GitHub</a>
+    <span>Libertad de crear · kit de ARCKHÉ AI</span>
+    <a class="arckhe" href="https://arckhe" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-liberdade-de-criar" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Tema claro</button>
 </div></footer>

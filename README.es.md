@@ -2,7 +2,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-[![Libertad de crear](guia/assets/banner-es.jpg)](https://inematds.github.io/liberdade-de-criar/guia/es/)
+[![Libertad de crear](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/es/)
 
 ![La herramienta cambia. La libertad de crear permanece.](aguia.png)
 
@@ -14,17 +14,17 @@ Quieres usar la IA sin perder la capacidad de decidir cómo se hace el trabajo, 
 
 ## 📖 Guía de uso
 
-Guía completa (página de presentación y pasos detallados): **https://inematds.github.io/liberdade-de-criar/guia/es/**
+Guía completa (página de presentación y pasos detallados): **https://linnoff88-dev.github.io/arckhe-liberdade-de-criar/guia/es/**
 
 ## Lecturas y video
 
 - [Bill Gates y el futuro del trabajo · PDF, 3 páginas](pdf/Bill_Gates_IA_e_Trabalho.pdf) (en portugués) — plazos estimados, ingresos, control y propósito.
-- [INEMA — Libertad de crear · PDF, 6 páginas](pdf/INEMA_Liberdade_de_Criar.pdf) (en portugués) — de la conversación con la IA a la creación de sistemas independientes.
+- [ARCKHÉ AI — Libertad de crear · PDF, 6 páginas](pdf/INEMA_Liberdade_de_Criar.pdf) (en portugués) — de la conversación con la IA a la creación de sistemas independientes.
 - [Episodio 1 · Bill Gates y la IA · 3 min 25 s · audio en portugués](https://www.youtube.com/watch?v=eRKnCsWFVrc)
 - [Episodio 2 · Cómo mantener tu independencia con la IA · 4 min 20 s · audio en portugués](https://www.youtube.com/watch?v=_gE0Xv9NQQU)
 - [Playbook de implementación](PLAYBOOK.es.md)
 
-Los plazos citados son estimaciones de Bill Gates en la entrevista con Nilay Patel en Decoder (The Verge). Los niveles de autonomía son una interpretación de INEMA. El AL6 es una hipótesis. La demostración compara reglas elegidas por una persona.
+Los plazos citados son estimaciones de Bill Gates en la entrevista con Nilay Patel en Decoder (The Verge). Los niveles de autonomía son una interpretación de ARCKHÉ AI. El AL6 es una hipótesis. La demostración compara reglas elegidas por una persona.
 
 ## Instalación y uso
 
